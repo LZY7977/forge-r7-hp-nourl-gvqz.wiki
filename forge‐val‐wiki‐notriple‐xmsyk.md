@@ -1,1 +1,0 @@
-validator probe (assessment-created)
